@@ -1,0 +1,195 @@
+{
+  "scenario_id": "scenario_5",
+  "name": "Scenario 5 - Worst case convergence",
+  "config": {
+    "speed_km_per_min": 1.0,
+    "charge_time_mins": 25
+  },
+  "weights": {
+    "individual": 1.0,
+    "operator": 1.0,
+    "overall": 1.0
+  },
+  "route": {
+    "stations": [
+      {
+        "id": "Bengaluru",
+        "type": "endpoint",
+        "capacity": 999,
+        "distance_from_start": 0
+      },
+      {
+        "id": "A",
+        "type": "charging",
+        "capacity": 1,
+        "distance_from_start": 100
+      },
+      {
+        "id": "B",
+        "type": "charging",
+        "capacity": 1,
+        "distance_from_start": 220
+      },
+      {
+        "id": "C",
+        "type": "charging",
+        "capacity": 1,
+        "distance_from_start": 320
+      },
+      {
+        "id": "D",
+        "type": "charging",
+        "capacity": 1,
+        "distance_from_start": 440
+      },
+      {
+        "id": "Kochi",
+        "type": "endpoint",
+        "capacity": 999,
+        "distance_from_start": 540
+      }
+    ]
+  },
+  "buses": [
+    {
+      "id": "bus-BK-01",
+      "operator": "kpn",
+      "direction": "Bengaluru->Kochi",
+      "departure_time": "19:00",
+      "max_range_km": 240
+    },
+    {
+      "id": "bus-BK-02",
+      "operator": "freshbus",
+      "direction": "Bengaluru->Kochi",
+      "departure_time": "19:08",
+      "max_range_km": 240
+    },
+    {
+      "id": "bus-BK-03",
+      "operator": "flixbus",
+      "direction": "Bengaluru->Kochi",
+      "departure_time": "19:16",
+      "max_range_km": 240
+    },
+    {
+      "id": "bus-BK-04",
+      "operator": "kpn",
+      "direction": "Bengaluru->Kochi",
+      "departure_time": "19:24",
+      "max_range_km": 240
+    },
+    {
+      "id": "bus-BK-05",
+      "operator": "freshbus",
+      "direction": "Bengaluru->Kochi",
+      "departure_time": "19:32",
+      "max_range_km": 240
+    },
+    {
+      "id": "bus-BK-06",
+      "operator": "flixbus",
+      "direction": "Bengaluru->Kochi",
+      "departure_time": "19:40",
+      "max_range_km": 240
+    },
+    {
+      "id": "bus-BK-07",
+      "operator": "kpn",
+      "direction": "Bengaluru->Kochi",
+      "departure_time": "19:48",
+      "max_range_km": 240
+    },
+    {
+      "id": "bus-BK-08",
+      "operator": "freshbus",
+      "direction": "Bengaluru->Kochi",
+      "departure_time": "19:56",
+      "max_range_km": 240
+    },
+    {
+      "id": "bus-BK-09",
+      "operator": "flixbus",
+      "direction": "Bengaluru->Kochi",
+      "departure_time": "20:04",
+      "max_range_km": 240
+    },
+    {
+      "id": "bus-BK-10",
+      "operator": "kpn",
+      "direction": "Bengaluru->Kochi",
+      "departure_time": "20:12",
+      "max_range_km": 240
+    },
+    {
+      "id": "bus-KB-01",
+      "operator": "freshbus",
+      "direction": "Kochi->Bengaluru",
+      "departure_time": "19:00",
+      "max_range_km": 240
+    },
+    {
+      "id": "bus-KB-02",
+      "operator": "flixbus",
+      "direction": "Kochi->Bengaluru",
+      "departure_time": "19:08",
+      "max_range_km": 240
+    },
+    {
+      "id": "bus-KB-03",
+      "operator": "kpn",
+      "direction": "Kochi->Bengaluru",
+      "departure_time": "19:16",
+      "max_range_km": 240
+    },
+    {
+      "id": "bus-KB-04",
+      "operator": "freshbus",
+      "direction": "Kochi->Bengaluru",
+      "departure_time": "19:24",
+      "max_range_km": 240
+    },
+    {
+      "id": "bus-KB-05",
+      "operator": "flixbus",
+      "direction": "Kochi->Bengaluru",
+      "departure_time": "19:32",
+      "max_range_km": 240
+    },
+    {
+      "id": "bus-KB-06",
+      "operator": "kpn",
+      "direction": "Kochi->Bengaluru",
+      "departure_time": "19:40",
+      "max_range_km": 240
+    },
+    {
+      "id": "bus-KB-07",
+      "operator": "freshbus",
+      "direction": "Kochi->Bengaluru",
+      "departure_time": "19:48",
+      "max_range_km": 240
+    },
+    {
+      "id": "bus-KB-08",
+      "operator": "flixbus",
+      "direction": "Kochi->Bengaluru",
+      "departure_time": "19:56",
+      "max_range_km": 240
+    },
+    {
+      "id": "bus-KB-09",
+      "operator": "kpn",
+      "direction": "Kochi->Bengaluru",
+      "departure_time": "20:04",
+      "max_range_km": 240
+    },
+    {
+      "id": "bus-KB-10",
+      "operator": "freshbus",
+      "direction": "Kochi->Bengaluru",
+      "departure_time": "20:12",
+      "max_range_km": 240
+    }
+  ]
+}
